@@ -1,0 +1,188 @@
+{
+  "live": [
+    {
+      "round": 1,
+      "model": [
+        {
+          "action": "ai.owner",
+          "source": "local",
+          "model": "",
+          "elapsed": 7889,
+          "reason": "回答格式不符",
+          "ids": []
+        },
+        {
+          "action": "ai.guest",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 3117,
+          "reason": "",
+          "ids": [
+            4,
+            8
+          ]
+        },
+        {
+          "action": "ai.guest",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 4372,
+          "reason": "",
+          "ids": [
+            1,
+            5
+          ]
+        },
+        {
+          "action": "ai.review",
+          "source": "local",
+          "model": "",
+          "elapsed": 5590,
+          "reason": "回答未通过门店校验",
+          "ids": []
+        }
+      ],
+      "flow": {
+        "results": [
+          "手机菜单链接至后厨可见 13083ms，下单至后厨 810ms（同机浏览器，非实体扫码）",
+          "堂食生日券、打包复购积分、刷新恢复及累计积分 44 核对通过",
+          "站内提醒按同意发送，退订后接收人数 0",
+          "记账折后收款 54 元、进货 60 元、语音、日报周报及天气切换通过",
+          "评价导入、必经店主确认、本地归档通过",
+          "改价和售罄已传播至顾客与动态打印菜单，六图及文案可预览",
+          "JS 未捕获异常 0"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "round": 2,
+      "model": [
+        {
+          "action": "ai.owner",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 6924,
+          "reason": "",
+          "ids": []
+        },
+        {
+          "action": "ai.guest",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 2023,
+          "reason": "",
+          "ids": [
+            4,
+            8
+          ]
+        },
+        {
+          "action": "ai.guest",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 3066,
+          "reason": "",
+          "ids": [
+            1,
+            5
+          ]
+        },
+        {
+          "action": "ai.review",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 4800,
+          "reason": "",
+          "ids": []
+        }
+      ],
+      "flow": {
+        "results": [
+          "手机菜单链接至后厨可见 9888ms，下单至后厨 215ms（同机浏览器，非实体扫码）",
+          "堂食生日券、打包复购积分、刷新恢复及累计积分 44 核对通过",
+          "站内提醒按同意发送，退订后接收人数 0",
+          "记账折后收款 54 元、进货 60 元、语音、日报周报及天气切换通过",
+          "评价导入、必经店主确认、本地归档通过",
+          "改价和售罄已传播至顾客与动态打印菜单，六图及文案可预览",
+          "JS 未捕获异常 0"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "round": 3,
+      "model": [
+        {
+          "action": "ai.owner",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 8797,
+          "reason": "",
+          "ids": []
+        },
+        {
+          "action": "ai.guest",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 2658,
+          "reason": "",
+          "ids": [
+            4,
+            8
+          ]
+        },
+        {
+          "action": "ai.guest",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 4247,
+          "reason": "",
+          "ids": [
+            1,
+            5
+          ]
+        },
+        {
+          "action": "ai.review",
+          "source": "model",
+          "model": "deepseek-v4.1-flash-1214",
+          "elapsed": 3683,
+          "reason": "",
+          "ids": []
+        }
+      ],
+      "flow": {
+        "results": [
+          "手机菜单链接至后厨可见 13624ms，下单至后厨 1805ms（同机浏览器，非实体扫码）",
+          "堂食生日券、打包复购积分、刷新恢复及累计积分 44 核对通过",
+          "站内提醒按同意发送，退订后接收人数 0",
+          "记账折后收款 54 元、进货 60 元、语音、日报周报及天气切换通过",
+          "评价导入、必经店主确认、本地归档通过",
+          "改价和售罄已传播至顾客与动态打印菜单，六图及文案可预览",
+          "JS 未捕获异常 0"
+        ],
+        "errors": []
+      }
+    }
+  ],
+  "offline": {
+    "log": [
+      "临时库私网桌码解码成功，A06",
+      "私网顾客访问店主台与账本均为 403",
+      "WebKit 引擎 26.5 八图+8张大图，刷新、加购与 A06 下单到收款通过，触摸事件 22 下单至后厨 1860 ms",
+      "Chrome 引擎 159.0.8154.108 八图+8张大图，刷新、加购与 A06 下单到收款通过，触摸事件 22 下单至后厨 832 ms",
+      "相同脚本已关闭临时私网服务，JS 异常为 0"
+    ],
+    "errs": []
+  },
+  "layout": [
+    "320 568 native both 8",
+    "360 780 light both 8",
+    "390 844 system both 8",
+    "430 932 dark both 8",
+    "844 390 native both 8",
+    "1440 960 native both 8",
+    "offline owner and review OK"
+  ]
+}

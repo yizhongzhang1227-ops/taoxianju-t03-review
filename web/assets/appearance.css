@@ -1,0 +1,115 @@
+/* Appearance controls are screen-only. Keep the original palette for print. */
+ui-appearance {
+  display:inline-flex; position:relative; flex:none; align-items:center; gap:6px;
+  height:34px; padding:0 10px; border:1px solid color-mix(in srgb, currentColor 23%, transparent);
+  border-radius:18px; font:550 13px/1.2 system-ui,sans-serif; white-space:nowrap;
+  letter-spacing:0; color:inherit; cursor:pointer; vertical-align:middle;
+}
+ui-appearance::before {
+  content:""; box-sizing:border-box; width:14px; height:14px; border:1.5px solid;
+  border-radius:50%; background:linear-gradient(90deg,currentColor 50%,transparent 50%);
+}
+ui-appearance:hover { background:color-mix(in srgb,currentColor 8%,transparent) }
+ui-appearance:focus-within { outline:2px solid currentColor; outline-offset:2px }
+html body ui-appearance > select {
+  position:absolute!important; inset:0!important; margin:0!important; opacity:0!important;
+  width:100%!important; min-width:0!important; height:100%!important; min-height:0!important;
+  display:block!important; cursor:pointer; padding:0!important; font-size:16px; z-index:1;
+}
+@media(max-width:540px) {
+  ui-appearance {font-size:12px; height:32px; padding:0 7px; gap:4px}
+  ui-appearance::before {width:12px; height:12px}
+}
+@media(max-width:375px) {ui-appearance::before {display:none}}
+@media print {ui-appearance {display:none!important}}
+
+@media screen {
+  :root[data-ui=light] {
+    color-scheme:light; --ui-page:#f5f6f8; --ui-card:#fff; --ui-soft:#edf0f3;
+    --ui-text:#17191c; --ui-muted:#505a65; --ui-line:#d1d7dd; --ui-hit:#e0e6ed;
+    --ui-accent:#2059a4; --ui-good:#116547; --ui-warn:#983917; --ui-action:#20242b;
+    --ui-okbg:#e5f5ed; --ui-warnbg:#ffefe3; --ui-on:#fff;
+  }
+  :root[data-ui=dark] {
+    color-scheme:dark; --ui-page:#101113; --ui-card:#1b1d21; --ui-soft:#25282e;
+    --ui-text:#f3f5f7; --ui-muted:#b8c0ca; --ui-line:#414750; --ui-hit:#343c48;
+    --ui-accent:#aacaFF; --ui-good:#81dfb4; --ui-warn:#ffb68f; --ui-action:#f0f2f6;
+    --ui-okbg:#16382e; --ui-warnbg:#462d20; --ui-on:#16181a;
+  }
+  :root[data-ui], :root[data-ui] body {background:var(--ui-page);color:var(--ui-text)}
+  :root[data-ui] dialog {background:var(--ui-card);color:var(--ui-text);border-color:var(--ui-line)}
+  :root[data-ui] :is(input:not([type=range],[type=color],[type=radio],[type=checkbox]),textarea,select) {
+    color:var(--ui-text);background-color:var(--ui-card);border-color:var(--ui-line)
+  }
+  :root[data-ui] :is(input,textarea)::placeholder {color:var(--ui-muted);opacity:1}
+  :root[data-ui] ui-appearance {color:var(--ui-text)}
+  :root[data-ui] :focus-visible {outline:2px solid var(--ui-accent);outline-offset:2px}
+  :root[data-ui] ui-appearance:focus-within {outline-color:var(--ui-accent)}
+
+  :root[data-ui], :root[data-ui] body {
+    --paper:var(--ui-page);
+    --ink:var(--ui-text);
+    --green:var(--ui-good);
+    --muted:var(--ui-muted);
+    --line:var(--ui-line);
+    --accent:var(--ui-warn);
+    --cream:var(--ui-card);
+  }
+  :root[data-ui] :is(
+    .card, .dish, button, .btn,
+    .lg-entry, .lg-actions, .tx-studio .ts-pic span, .tx-studio [data-ts-close],
+    .tx-studio dialog.ts-dialog, .rv .rv-inbox button
+  ) {background:var(--ui-card)}
+  :root[data-ui] :is(
+    .tx-studio .ts-tabs, .tx-studio .ts-body, .rv .rv-tab b, .rv .rv-inbox button:hover,
+    .hints .btn, .side, .lg-tabs, .lg-card
+  ) {background:var(--ui-soft)}
+  :root[data-ui] :is(
+    .side nav a.active, .rv .rv-inbox [aria-current=true], .lg-actions [data-example]:hover, .lg-entry button:hover
+  ) {background:var(--ui-hit)}
+  :root[data-ui] :is(
+    .btn, button, .tx-studio .ts-tabs button, .tx-studio .ts-pic span,
+    .tx-studio [data-ts-close], .tx-studio dialog.ts-dialog, .rv .rv-tab [aria-pressed=true], .rv .rv-fix button,
+    .rv .rv-search button, .side, .side nav a, .side>a,
+    .side nav a.active, .stat, .lg-card, .lg-total strong,
+    .lg-forecast strong
+  ) {color:var(--ui-text)}
+  :root[data-ui] :is(
+    .tx-studio .ts-bar p, .tx-studio .ts-fine, .tx-studio .ts-info, .tx-studio .ts-sources p,
+    .lg-entry small, .lg-total small, .lg-forecast small, .lg-forecast p,
+    .lg-info, .side .mark small
+  ) {color:var(--ui-muted)}
+  :root[data-ui] :is(
+    .cartbar, .primary, .btn.primary, .accent,
+    .btn.accent, .lg-tabs button[aria-pressed=true], .tx-studio .ts-tabs button[aria-pressed=true], .rv .rv-tab [aria-pressed=true] b,
+    #toast
+  ) {background:var(--ui-action);color:var(--ui-on)}
+  :root[data-ui] :is(
+    .rv .rv-alert, .rv .rv-meta .good, .pill:not(.hot), .lg-badge
+  ) {background:var(--ui-okbg);color:var(--ui-good)}
+  :root[data-ui] :is(
+    .hot, .ticket .note, #lg-note div, .rv .rv-alert.warn,
+    .rv .rv-meta .bad, .rv .rv-meta .mid
+  ) {background:var(--ui-warnbg);color:var(--ui-warn)}
+
+  :root[data-ui] .side nav a.active {box-shadow:inset 0 0 0 1px var(--ui-line)}
+  :root[data-ui] :is(.hero,.banner) {color:white;--green:#ddffec;--muted:#dbebe2;--accent:#ffc8ae}
+  :root[data-ui] .banner .btn:not(.accent) {color:white;background:#ffffff19}
+  :root[data-ui] .cartbar * {color:inherit}
+  @media(max-width:530px){.guest header{flex-wrap:wrap}.guest header .row{margin-left:auto}.guest header .mark small{display:none}}
+
+  :root[data-ui] .lg-page {--lg-green:var(--ui-good);--lg-line:var(--ui-line);--lg-red:var(--ui-warn);color:var(--ui-text)}
+  :root[data-ui] .rv {--rv-g:var(--ui-good);--rv-r:var(--ui-warn);--rv-br:var(--ui-line);color:var(--ui-text)}
+  :root[data-ui] .tx-studio {--ts-g:var(--ui-text);--ts-line:var(--ui-line);--ts-r:var(--ui-warn);--ts-note:var(--ui-muted)}
+  :root[data-ui] :is(.dish .eyebrow,.lg-page small,.lg-info,.lg-form label,.lg-total,.lg-bars button,.lg-entry button,.rv small,.ts-meta small) {color:var(--ui-muted)}
+  :root[data-ui] :is(.lg-forecast div,.lg-forecast div:nth-child(-n+2),#lg-breakdown tbody tr:nth-child(odd),.lg-tabs,.lg-card,.lg-actions,.rv .rv-inbox button) {background:var(--ui-soft);color:var(--ui-text)}
+  :root[data-ui] .lg-tabs button[aria-pressed=true] {background:var(--ui-action);color:var(--ui-on)}
+  :root[data-ui] .lg-page .lg-badge {color:var(--ui-good)}
+  .guest header ui-appearance {margin-left:auto}
+
+  :root[data-ui] .area main a:not(.btn) {color:var(--ui-accent)}
+  :root[data-ui] .rv .rv-line {color:var(--ui-text)}
+  :root[data-ui] .rv .rv-fix label {color:var(--ui-muted)}
+  .ts-dialog > ui-appearance {margin:10px}
+  .rv dialog > ui-appearance {margin-bottom:10px}
+}

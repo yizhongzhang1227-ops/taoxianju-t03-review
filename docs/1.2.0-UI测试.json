@@ -1,0 +1,246 @@
+{
+  "groups": [
+    {
+      "case": "320_568_native_std",
+      "passed": true,
+      "layout_checks": 14,
+      "actions": 30,
+      "issues": 0
+    },
+    {
+      "case": "320_568_native_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "320_568_dark_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "320_568_dark_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "360_740_native_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "360_740_native_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "360_740_dark_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "360_740_dark_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "390_844_native_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "390_844_native_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "390_844_dark_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "390_844_dark_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "430_932_native_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "430_932_native_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "430_932_dark_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "430_932_dark_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "640_320_native_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "640_320_native_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "640_320_dark_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "640_320_dark_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "844_390_native_std",
+      "passed": true,
+      "layout_checks": 14,
+      "actions": 30,
+      "issues": 0
+    },
+    {
+      "case": "844_390_native_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "844_390_dark_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "844_390_dark_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    },
+    {
+      "case": "360_740_system_std",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 16,
+      "issues": 0
+    },
+    {
+      "case": "390_844_light_lg",
+      "passed": true,
+      "layout_checks": 7,
+      "actions": 18,
+      "issues": 0
+    }
+  ],
+  "warnings": [],
+  "sync": {
+    "newPriceMs": 1753,
+    "soldOutMs": 1754,
+    "reloadOut": true,
+    "tab2Before": "1\n¥18\n已选 1 份\n核对订单",
+    "tab2After": "2\n¥30\n已选 2 份\n核对订单",
+    "secondClosed": true,
+    "largeTab2": true,
+    "tab1": "2\n¥30\n已选 2 份\n核对订单",
+    "tab2Reload": "2\n¥30\n已选 2 份\n核对订单"
+  },
+  "touch": [
+    {
+      "log": [
+        "临时库私网桌码解码成功，A06",
+        "私网顾客访问店主台与账本均为 403",
+        "WebKit 引擎 26.5 八图+8张大图，刷新、加购与 A06 下单到收款通过，触摸事件 20 下单至后厨 870 ms",
+        "Chrome 引擎 159.0.8154.108 八图+8张大图，刷新、加购与 A06 下单到收款通过，触摸事件 20 下单至后厨 1841 ms",
+        "相同脚本已关闭临时私网服务，JS 异常为 0"
+      ],
+      "errs": []
+    },
+    {
+      "log": [
+        "临时库私网桌码解码成功，A06",
+        "私网顾客访问店主台与账本均为 403",
+        "WebKit 引擎 26.5 八图+8张大图，刷新、加购与 A06 下单到收款通过，触摸事件 20 下单至后厨 1833 ms",
+        "Chrome 引擎 159.0.8154.108 八图+8张大图，刷新、加购与 A06 下单到收款通过，触摸事件 20 下单至后厨 837 ms",
+        "相同脚本已关闭临时私网服务，JS 异常为 0"
+      ],
+      "errs": []
+    }
+  ],
+  "integration": [
+    {
+      "results": [
+        "手机菜单链接至后厨可见 11471ms，下单至后厨 837ms（同机浏览器，非实体扫码）",
+        "堂食生日券、打包复购积分、刷新恢复及累计积分 44 核对通过",
+        "站内提醒按同意发送，退订后接收人数 0",
+        "记账折后收款 54 元、进货 60 元、语音、日报周报及天气切换通过",
+        "评价导入、必经店主确认、本地归档通过",
+        "改价和售罄已传播至顾客与动态打印菜单，六图及文案可预览",
+        "JS 未捕获异常 0"
+      ],
+      "errors": []
+    },
+    {
+      "results": [
+        "手机菜单链接至后厨可见 5733ms，下单至后厨 2338ms（同机浏览器，非实体扫码）",
+        "堂食生日券、打包复购积分、刷新恢复及累计积分 44 核对通过",
+        "站内提醒按同意发送，退订后接收人数 0",
+        "记账折后收款 54 元、进货 60 元、语音、日报周报及天气切换通过",
+        "评价导入、必经店主确认、本地归档通过",
+        "改价和售罄已传播至顾客与动态打印菜单，六图及文案可预览",
+        "JS 未捕获异常 0"
+      ],
+      "errors": []
+    }
+  ]
+}
