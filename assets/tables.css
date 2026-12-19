@@ -1,0 +1,106 @@
+/* 堂食桌码。二维码始终是白底黑码，主题仅作用于外层。 */
+.tx-tables,.tx-table-large{color:var(--op-ink);overflow-wrap:anywhere}
+.tx-tables h2,.tx-tables h3,.tx-tables p,.tx-table-large p{margin:0}
+.tx-tables .tx-table-heading{gap:16px}
+.tx-table-heading p,.tx-table-network p,.tx-table-large p,.tx-tables #tableHelp{
+ color:var(--op-sub);font-size:14px;line-height:1.6;margin-top:5px;
+}
+.tx-table-heading .btn,.tx-table-network .btn,.tx-tables #tableAdd{font-size:14px;min-height:42px}
+.tx-tables .tx-table-network{
+ display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+ padding:17px 20px;margin:20px 0 22px;
+}
+.tx-tables #tableNetStatus{flex:1;min-width:min(315px,100%);font-size:15px}
+.tx-tables #tableNetStatus>div{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+.tx-tables #tableNetStatus b{display:inline-flex;align-items:center;gap:8px}
+.tx-tables #tableNetStatus b:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--op-red)}
+.tx-tables[data-mode=lan] #tableNetStatus b:before{background:var(--op-green)}
+.tx-tables #tableNetStatus code{font-size:13px;border-radius:6px;padding:3px 7px;background:var(--op-tint);color:var(--op-sub)}
+.tx-tables #tableNetStatus p{font-size:13px}
+.tx-tables[data-mode=error] #tableNetStatus{color:var(--op-red)}
+.tx-tables .tx-table-controls{gap:10px}
+.tx-tables .tx-table-controls small{font-size:14px;font-weight:500;color:var(--op-sub);margin-left:6px}
+.tx-tables #tableForm{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tx-tables #tableForm label{font-size:14px}
+.tx-tables #tableForm input#tableSeat{width:135px;min-height:42px;padding:8px 13px;font-size:16px}
+.tx-tables #tableSeat[aria-invalid=true]{border-color:var(--op-red)}
+.tx-tables #tableHelp{text-align:right;font-size:13px;min-height:21px;margin:6px 0 15px}
+.tx-tables:has([aria-invalid=true]) #tableHelp{color:var(--op-red)}
+.tx-table-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.op-owner .tx-tables .tx-table-card{padding:18px 16px 15px;text-align:center;min-width:0;overflow:hidden}
+.tx-table-card:focus{outline:2px solid var(--op-green);outline-offset:2px}
+.tx-table-label{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;
+ padding:0 3px 13px;border-bottom:1px solid var(--op-rule)}
+.tx-table-label strong{font-size:23px;line-height:1.25;letter-spacing:.02em;color:var(--op-green)}
+.tx-table-label span{font-size:13px;color:var(--op-sub)}
+html .tx-tables .tx-table-label [data-table-action=remove]{
+ font-size:13px;font-weight:500;color:var(--op-red);border:none;background:none;
+ padding:4px 5px;min-height:34px;
+}
+.tx-table-code{background:white;border-radius:12px;overflow:hidden;width:min(100%,188px);margin:12px auto 4px}
+.tx-table-code svg{width:100%;height:auto;display:block;background:white;aspect-ratio:1;forced-color-adjust:none}
+.tx-table-caption{font-size:13px;color:var(--op-sub);line-height:1.65;margin-top:6px}
+.tx-table-actions{display:flex;align-items:stretch;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.tx-table-actions .btn{font-size:14px;padding:8px 12px;min-height:42px;line-height:1.4}
+.tx-table-actions .ico,.tx-table-heading .ico,.tx-table-network .ico{width:17px;height:17px}
+.tx-table-large{text-align:center;padding-bottom:2px}
+.tx-table-large .tx-table-code{width:min(100%,360px,54dvh);margin:16px auto}
+.tx-table-large p{font-size:13px}
+.tx-table-large .tx-table-actions{gap:12px}
+.tx-table-large .btn{min-width:92px}
+@media(max-width:1230px){
+ .tx-table-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+}
+@media(max-width:880px){
+ .tx-table-actions .btn{padding:8px 9px;font-size:13px}
+ .op-owner .tx-tables .tx-table-card{padding:14px 12px}
+}
+@media(max-width:760px){
+ .tx-table-heading h2{font-size:20px}
+ .tx-tables .tx-table-network{margin:16px 0;padding:15px}
+ .tx-table-heading>.row,.tx-table-network .row{width:100%;gap:7px}
+ .tx-table-heading .btn,.tx-table-network .btn,.tx-tables #tableAdd{padding:9px 11px;min-height:44px;gap:6px}
+ .tx-table-heading .btn,.tx-table-network .btn:last-child{flex:1}
+ .tx-tables #tableForm{gap:7px}
+ .tx-tables #tableHelp{text-align:left;margin:9px 0 13px}
+ .tx-table-actions .btn{min-height:44px}
+}
+@media(max-width:620px){
+ .tx-table-grid{grid-template-columns:minmax(0,1fr)}
+ .op-owner .tx-tables .tx-table-card{padding:15px}
+ .tx-tables #tableForm{width:100%}
+ .tx-tables #tableForm label{width:100%}
+ .tx-tables #tableForm input#tableSeat{flex:1;width:auto}
+ .tx-table-actions .btn{flex:1;font-size:14px}
+ .tx-table-actions .btn.primary{flex:1.65}
+ .tx-table-code{width:min(100%,202px)}
+}
+@media(max-width:370px){
+ .tx-tables .tx-table-heading .btn{font-size:13px;padding:9px 5px}
+ .tx-table-heading .btn:first-child{flex:1.2}
+ .tx-table-actions .btn{font-size:13px;padding-inline:7px}
+ .tx-tables #tableNetStatus code{font-size:12px}
+}
+@page tx-table-sheet {size:A4 portrait;margin:12mm}
+@media print{
+ body:has(.tx-tables){page:tx-table-sheet;background:white!important;min-width:0;margin:0}
+ .shell:has(.tx-tables),.shell:has(.tx-tables) .area,.shell:has(.tx-tables) main{
+  display:block!important;max-width:none!important;margin:0!important;padding:0!important;background:white!important;
+ }
+ .shell:has(.tx-tables) .side,.shell:has(.tx-tables) .area>header,
+ .tx-tables>:not(.tx-table-grid),.tx-tables .tx-table-actions,
+ .tx-tables button,body:has(.tx-tables) #toast,body:has(.tx-tables) dialog{display:none!important}
+ .tx-tables,.tx-tables .tx-table-grid{display:block!important;margin:0;padding:0;border:0;color:black!important;background:white!important}
+ .tx-tables .tx-table-grid{font-size:0;line-height:0;white-space:normal;text-align:left;orphans:1;widows:1}
+ html .op-owner .tx-tables .tx-table-card{
+  display:inline-block;vertical-align:top;width:48%;height:85mm;margin:1mm 1%;padding:4mm;break-inside:avoid;
+  border:.2mm dashed #888;border-radius:0;color:black!important;background:white!important;box-shadow:none;outline:0;
+  print-color-adjust:exact;-webkit-print-color-adjust:exact
+ }
+ .tx-table-card .tx-table-label{line-height:1.3;border:0;padding:0}
+ .tx-table-card .tx-table-label span{font-size:10pt;color:black}
+ .tx-table-card .tx-table-label strong{font-size:13pt;color:black}
+ .tx-table-card .tx-table-code{width:57mm;margin:2mm auto 1mm;background:white}
+ .tx-table-card .tx-table-caption{margin:0;color:#111;font-size:10pt;line-height:1.2}
+}
+

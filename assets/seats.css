@@ -1,0 +1,74 @@
+/* 桌码及验收提示由顾客端单独加载。 */
+.visitor .guest .dine-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 18px}
+.visitor .guest #serving{display:contents}
+.visitor .guest .dine-row .shortcuts{grid-column:3;grid-row:1;justify-self:end}
+.visitor .guest .dine-row .switcher{grid-column:1;grid-row:1;justify-self:start}
+.visitor #tableContext,.visitor .seat-confirm,.visitor .seat-receipt{
+  display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;color:var(--tx-deep);
+  background:var(--tx-tint);border-radius:11px;padding:10px 14px
+}
+.visitor #tableContext{grid-column:2;grid-row:1;justify-content:space-between;min-height:43px;padding:6px 13px}
+.visitor #tableContext .seat-id{display:inline-flex;align-items:center;gap:6px;margin:0;max-width:none;
+  color:inherit;white-space:normal;overflow-wrap:anywhere;overflow:visible;font-size:16px;font-weight:700;line-height:1.45}
+.visitor #tableContext .ico{width:17px;height:17px;flex:none}
+.visitor #tableContext small,.visitor .seat-confirm small{font-size:13px;font-weight:500;line-height:1.55}
+.visitor #tableContext.trial-context{background:var(--ui-warnbg,#fff0df);color:var(--ui-warn,#8b3513)}
+.visitor #tableContext .trial-note{font-weight:650}
+.visitor #app #tableContext .seat-demo{gap:3px;min-height:34px;background:transparent;
+  color:var(--tx-deep);font-size:14px;padding:3px 0 3px 5px;border:0;white-space:nowrap}
+.visitor #app #tableContext .seat-demo .ico{width:15px}
+.visitor .guest .dine-row button:disabled,.visitor #modal .confirm-mode button:disabled{opacity:.54;cursor:default}
+.visitor .seat-confirm,.visitor .seat-receipt{justify-content:space-between;margin:14px 0 8px;
+  font-size:16px;font-weight:650;overflow-wrap:anywhere}
+.visitor .seat-receipt small{font-size:13px;font-weight:450}
+.visitor #modal .checkout-box #seat{letter-spacing:.04em;text-transform:uppercase}
+.visitor #modal .checkout-box #seat[readonly]{background:var(--tx-soft);color:var(--tx-deep);font-weight:700}
+.visitor .seat-picker{padding-top:8px}
+.visitor .seat-picker p{line-height:1.65}
+.visitor .seat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.visitor #modal .seat-grid .seat-link{display:flex;align-items:center;gap:7px;min-height:54px;
+  padding:10px 6px;border:1px solid var(--tx-rule);color:var(--tx-deep);background:var(--tx-tint);
+  font-size:16px;font-weight:680;white-space:nowrap}
+.visitor #modal .seat-grid .seat-link:hover{border-color:var(--tx-deep)}
+.visitor .seat-link .ico{width:17px;height:17px}
+.visitor .process.trial-progress{grid-template-columns:repeat(2,minmax(0,1fr))}
+.visitor.large #tableContext .seat-id,.visitor.large .seat-confirm,.visitor.large .seat-receipt{font-size:19px}
+.visitor.large #tableContext small,.visitor.large .seat-confirm small{font-size:15px}
+.seat-failure{margin:10vh auto;width:min(91vw,440px);padding:23px;overflow-wrap:anywhere}
+.seat-failure p{line-height:1.65;margin:14px 0}
+@media(max-width:900px){
+ .visitor .guest .dine-row{grid-template-columns:auto minmax(0,1fr);gap:7px}
+ .visitor .guest .dine-row .shortcuts{grid-column:2}
+ .visitor .guest #tableContext{grid-column:1/-1;grid-row:2;min-height:42px;padding:6px 11px;gap:3px 8px}
+ .visitor .guest #tableContext .seat-id{font-size:15px}
+ .visitor.large .guest #tableContext .seat-id{font-size:18px}
+ .visitor #app #tableContext .seat-demo{min-height:36px}
+ .visitor .guest .switcher button{min-height:37px}
+}
+@media(max-width:420px){
+ .visitor #modal .seat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .visitor .guest #tableContext.trial-context{flex-direction:column;align-items:flex-start;gap:2px}
+ .visitor .guest #tableContext.trial-context small{padding-left:23px}
+ .visitor #tableContext small{font-size:12px}
+ .visitor .seat-confirm,.visitor .seat-receipt{padding:9px 11px;gap:4px 8px}
+}
+@media(max-width:355px){
+ .visitor .guest #tableContext{padding:7px 9px}
+ .visitor #app #tableContext .seat-demo{font-size:13px;padding:0}
+ .visitor.large .guest #tableContext .seat-id{font-size:16px}
+ .visitor .guest #tableContext .seat-id{font-size:14px}
+ .visitor #modal .checkout-box .fields{grid-template-columns:minmax(0,1fr)}
+}
+
+.visitor #app #mealPair:not(:empty){padding:12px 0 0}
+.visitor #app .meal-skip{display:flex;width:100%;text-align:left;justify-content:space-between;gap:6px;padding:11px 18px;background:var(--tx-tint);border:1px solid var(--tx-rule);color:var(--tx-deep);border-radius:15px}
+.visitor .meal-skip small{display:block;margin-top:3px;font-size:13px;font-weight:500}
+.visitor .meal-skip strong{display:inline-flex;align-items:center;white-space:nowrap;padding:10px 12px;background:#114839;color:white;border-radius:10px;font-size:14px}
+.visitor .meal-skip strong .ico{width:16px;height:16px}
+.visitor .fast-notes{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}
+.visitor #modal .fast-notes button{padding:8px 12px;min-height:37px;font-size:14px;color:var(--tx-deep);background:var(--tx-soft)}
+.visitor #modal .fast-notes button[aria-pressed=true]{background:#134c3d;color:white;border-color:#134c3d}
+.visitor #modal .seat-confirm{margin:10px 0 3px}
+@media(max-width:900px){.visitor #app #mealPair:not(:empty){background:var(--tx-tile);padding:2px 16px 9px}.visitor #app .meal-skip{padding:9px 12px}.visitor .meal-skip small{font-size:12px}.visitor .meal-skip strong{padding:10px 9px}}
+@media(max-width:370px){.visitor #app #mealPair:not(:empty){padding-inline:12px}.visitor #app .meal-skip{font-size:14px;padding:9px}.visitor .meal-skip strong{font-size:13px;padding:9px}.visitor .fast-notes{gap:6px}.visitor #modal .fast-notes button{padding:8px 10px}}
+

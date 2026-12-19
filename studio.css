@@ -1,0 +1,73 @@
+.tx-studio{--ts-g:#134c3d;--ts-r:#a83c22;--ts-line:#dddace;--ts-note:#596760;min-width:0;color:var(--ts-g);container:studio / inline-size}
+.tx-studio *{box-sizing:border-box}
+.tx-studio :is(h2,h3,small,p){margin:0}
+.tx-studio h2{font:900 27px/1.2 "Songti SC",serif}
+.tx-studio :is(h2+p,.ts-bar p){color:var(--ts-note);font-size:13px;line-height:1.55;margin:6px 0 0}
+.tx-studio :is(.ts-title,.ts-bar,.ts-meta .ts-step){display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.tx-studio .ts-tabs{display:flex;padding:4px;border-radius:12px;background:#e9eadf;gap:5px}
+.tx-studio .ts-tabs button{padding:10px 17px;border:0;border-radius:9px;color:var(--ts-g);font-size:14px;font-weight:600;cursor:pointer;background:transparent}
+.tx-studio .ts-tabs button[aria-pressed=true]{background:var(--ts-g);color:white}
+.tx-studio .ts-shelf{margin:22px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tx-studio .ts-unit{min-width:0;padding:0}
+.tx-studio .ts-pic{position:relative;display:block;cursor:zoom-in;background:#e8e4d8;width:100%;padding:14px;border:0;border-radius:12px;overflow:hidden;text-align:center}
+.tx-studio .ts-pic img{display:block;margin:auto;width:100%;max-height:clamp(290px,45vh,510px);object-fit:contain;filter:drop-shadow(1px 3px 3px #342d1c20);border-radius:0;transition:transform .2s ease}
+.tx-studio .ts-pic:hover img{transform:scale(1.02)}
+.tx-studio .ts-pic span{position:absolute;right:12px;bottom:12px;padding:6px 11px;font-size:13px;background:#fff;color:var(--ts-g);border-radius:8px;opacity:0}
+.tx-studio .ts-pic:is(:hover,:focus-visible) span{opacity:1}
+.tx-studio .ts-caption{display:flex;align-items:center;flex-wrap:wrap;gap:5px 11px;margin:12px 0 4px}
+.tx-studio .ts-caption span,.tx-studio .ts-meta small{font-size:12px;color:var(--ts-r);letter-spacing:.05em;font-weight:700}
+.tx-studio .ts-caption strong{font-size:16px;line-height:1.35}
+.tx-studio :is(.ts-links,.ts-actions){display:flex;gap:8px 15px;align-items:center;flex-wrap:wrap}
+.tx-studio .ts-links a{display:inline-block;color:var(--ts-g);font-size:13px;padding:8px 0;line-height:1.3;text-decoration:underline;text-decoration-color:#9fb3a8;text-underline-offset:.3em}
+.tx-studio .ts-links a:hover{color:var(--ts-r)}
+.tx-studio .ts-bar{border-top:1px solid var(--ts-line);padding:19px 0 9px}
+.tx-studio .ts-fine,.tx-studio .ts-info{font-size:13px;line-height:1.6;margin-top:8px;color:var(--ts-note)}
+.tx-studio .ts-info{color:var(--ts-r)}
+.tx-studio .ts-info:empty{display:none}
+.tx-studio .ts-body{white-space:pre-wrap;padding:16px 19px;font-size:14px;line-height:1.7;background:#efede4;color:#213f33;border-radius:11px}
+.tx-studio dialog.ts-dialog{position:fixed;inset:0;margin:auto;max-height:92dvh;width:min(92vw,970px);max-width:97vw;background:#fffdf6;overflow:auto;border:none;border-radius:18px;padding:0;color:var(--ts-g);box-shadow:0 18px 70px #09291840}
+.tx-studio dialog.ts-dialog[open]{display:grid;grid-template-columns:minmax(0,55%) minmax(0,45%);gap:0}
+.tx-studio .ts-dialog::backdrop{background:#0a201ccc}
+.tx-studio [data-ts-close]{position:absolute;top:13px;right:14px;border-radius:30px;display:grid;place-content:center;font:400 26px/1 sans-serif;width:38px;height:38px;background:#fff;color:var(--ts-g);border:1px solid var(--ts-line);cursor:pointer;z-index:1}
+.tx-studio .ts-art{background:#e0dfd2;padding:22px;display:grid;place-content:center}
+.tx-studio .ts-art :is(img,svg){display:block;width:100%;max-height:82dvh;height:auto;object-fit:contain;max-width:100%;filter:drop-shadow(0 5px 14px #2c261b22);border-radius:0}
+.tx-studio .ts-meta{align-self:center;padding:58px 32px 28px;display:grid;gap:15px}
+.tx-studio .ts-meta h3{font:900 29px/1.4 "Songti SC",serif}
+.tx-studio .ts-meta p{font-size:14px;line-height:1.7;color:#44564d}
+.tx-studio .ts-meta .ts-step{margin-top:8px;border-top:1px solid var(--ts-line);padding-top:17px;font-size:13px}
+.tx-studio .ts-printer{position:fixed;left:-100vw;top:0;width:2px;height:2px;border:0}
+@container studio (max-width:840px){
+ .tx-studio .ts-shelf{gap:12px}
+ .tx-studio .ts-pic{padding:7px}
+ .tx-studio .ts-caption{display:grid}
+}
+@container studio (max-width:620px){
+ .tx-studio .ts-shelf{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tx-studio .ts-caption strong{font-size:14px}
+ .tx-studio .ts-links{gap:0 9px}
+ .tx-studio .ts-links a{font-size:12px}
+ .tx-studio .ts-tabs button{padding:10px 12px}
+}
+@media(max-width:720px){
+ .tx-studio dialog.ts-dialog[open]{display:block}
+ .tx-studio .ts-art{padding:56px 13px 13px}
+ .tx-studio .ts-art :is(img,svg){max-height:51dvh}
+ .tx-studio .ts-meta{padding:18px;gap:8px}
+ .tx-studio .ts-meta h3{font-size:24px}
+}
+
+.tx-studio .ts-sources{margin-top:15px;font-size:13px;line-height:1.7}
+.tx-studio .ts-sources summary{color:var(--ts-g);cursor:pointer;font-weight:650}
+.tx-studio .ts-sources p{margin:5px 0;color:var(--ts-note)}
+.tx-studio .ts-sources a{color:var(--ts-g);text-decoration:underline;text-underline-offset:3px}
+
+.tx-studio .ts-shelf.boards{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tx-studio .ts-shelf.boards .ts-caption span{white-space:nowrap}
+.tx-studio .ts-bar .ts-actions{gap:10px}
+@container studio (max-width:870px){
+  .tx-studio .ts-shelf.boards{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
+  .tx-studio .ts-shelf.boards .ts-caption{display:grid}
+  .tx-studio .ts-bar .ts-actions .btn{font-size:13px;padding:9px 12px}
+}
+/* Keep the modal's appearance control accessible without taking a grid cell. */
+.tx-studio dialog.ts-dialog > ui-appearance{position:absolute;top:16px;right:66px;z-index:2;margin:0;width:max-content}
